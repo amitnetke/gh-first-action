@@ -11,7 +11,7 @@ jobs:
       - name: uplocad artifcat
         uses: actions/upload-artifact@v4
         with:
-          name: repo
+          name: repotest
           path: .
   test:
     runs-on: ubuntu-latest
@@ -19,7 +19,7 @@ jobs:
       - name: download
         uses: actions/download-artifact@v4
         with:
-          name: repo
+          name: repotest
       - name: test
         run: echo "test"
       
