@@ -13,6 +13,15 @@ jobs:
       - name: Test
         run: echo "tedt"
       - name: Sonar
-        needs: Test
         run: echo "Sonar"
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Test
+        run: echo "tedt"
+        
+        
 
